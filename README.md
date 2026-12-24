@@ -9,9 +9,9 @@ O que interessa é a deriva: o cabeçalho que sumiu numa migração, o certifica
 que passou a ser emitido por outro fornecedor, o subdomínio de homologação que
 apareceu num log de Transparência. Isso só aparece medindo todo dia e comparando.
 
-**Última coleta:** 2026-12-24T07:31:27+00:00 · **1614 coletas** na série (de hora em hora) · **1595 instantâneos** guardados
+**Última coleta:** 2026-12-24T12:41:57+00:00 · **1615 coletas** na série (de hora em hora) · **1596 instantâneos** guardados
 
-O quadro abaixo é do instantâneo de `2026-12-24T07:31:27+00:00`, com 30/30 sondas conclusivas. Instantâneo com os
+O quadro abaixo é do instantâneo de `2026-12-24T12:41:57+00:00`, com 30/30 sondas conclusivas. Instantâneo com os
 cabeçalhos inteiros só é guardado quando alguma coisa muda — a série
 registra todas as horas, mas 23 KB de cabeçalhos idênticos por hora
 seriam 193 MB por ano de histórico para dizer que nada aconteceu.
@@ -25,7 +25,7 @@ seriam 193 MB por ano de histórico para dizer que nada aconteceu.
 | `www.cloudflare.com` | referencia | **7.6** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 59d |
 | `github.com` | referencia | **7.5** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 34d |
 | `www.mozilla.org` | referencia | **7.3** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 85d |
-| `web.dev` | referencia | **6.3** | ✅ | ✅ | ✅ | ✅ | — | — | 60d |
+| `web.dev` | referencia | **6.3** | ✅ | ✅ | ✅ | ✅ | — | — | 59d |
 
 `·` significa **inconclusivo**: a sonda não conseguiu medir. Não é o mesmo que
 ausente, e este projeto nunca escreve um pelo outro.
@@ -47,6 +47,7 @@ barrando nada.
 
 Dias em que a superfície observada mudou:
 
+- [2026-12-24](diario/2026-12-24.md)
 - [2026-12-20](diario/2026-12-20.md)
 - [2026-12-18](diario/2026-12-18.md)
 - [2026-12-15](diario/2026-12-15.md)
@@ -56,7 +57,6 @@ Dias em que a superfície observada mudou:
 - [2026-11-24](diario/2026-11-24.md)
 - [2026-11-19](diario/2026-11-19.md)
 - [2026-11-18](diario/2026-11-18.md)
-- [2026-11-17](diario/2026-11-17.md)
 
 ## Como isto funciona
 
