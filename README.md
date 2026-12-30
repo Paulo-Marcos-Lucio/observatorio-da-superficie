@@ -9,9 +9,9 @@ O que interessa é a deriva: o cabeçalho que sumiu numa migração, o certifica
 que passou a ser emitido por outro fornecedor, o subdomínio de homologação que
 apareceu num log de Transparência. Isso só aparece medindo todo dia e comparando.
 
-**Última coleta:** 2026-12-30T12:42:09+00:00 · **1660 coletas** na série (de hora em hora) · **1641 instantâneos** guardados
+**Última coleta:** 2026-12-30T15:58:11+00:00 · **1661 coletas** na série (de hora em hora) · **1642 instantâneos** guardados
 
-O quadro abaixo é do instantâneo de `2026-12-30T12:42:09+00:00`, com 30/30 sondas conclusivas. Instantâneo com os
+O quadro abaixo é do instantâneo de `2026-12-30T15:58:11+00:00`, com 30/30 sondas conclusivas. Instantâneo com os
 cabeçalhos inteiros só é guardado quando alguma coisa muda — a série
 registra todas as horas, mas 23 KB de cabeçalhos idênticos por hora
 seriam 193 MB por ano de histórico para dizer que nada aconteceu.
@@ -47,6 +47,7 @@ barrando nada.
 
 Dias em que a superfície observada mudou:
 
+- [2026-12-30](diario/2026-12-30.md)
 - [2026-12-29](diario/2026-12-29.md)
 - [2026-12-28](diario/2026-12-28.md)
 - [2026-12-24](diario/2026-12-24.md)
@@ -56,7 +57,6 @@ Dias em que a superfície observada mudou:
 - [2026-12-11](diario/2026-12-11.md)
 - [2026-12-10](diario/2026-12-10.md)
 - [2026-12-08](diario/2026-12-08.md)
-- [2026-11-24](diario/2026-11-24.md)
 
 ## Como isto funciona
 
